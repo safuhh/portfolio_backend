@@ -10,10 +10,7 @@ const PORT = process.env.PORT || 5000;
 
 // CORS configuration (allow cookies and credentials)
 const allowedOrigins = [
-  'http://localhost:3000',
-  'http://localhost:3001',
-  'http://127.0.0.1:3000',
-  'http://127.0.0.1:3001'
+  'https://port-folio-frontend-six.vercel.app'
 ];
 
 app.use(cors({
