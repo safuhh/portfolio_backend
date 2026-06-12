@@ -10,7 +10,7 @@ const PORT = process.env.PORT || 5000;
 
 // CORS configuration (allow cookies and credentials)
 const allowedOrigins = [
-  'https://port-folio-frontend-six.vercel.app'
+  'https://port-folio-frontend-bb9n.vercel.app'
 ];
 
 app.use(cors({
@@ -50,7 +50,7 @@ app.use((err, req, res, next) => {
 });
 
 // Database Connection and Server Start
-const MONGO_URI = process.env.MONGO_URI || 'mongodb://127.0.0.1:27017/portfolio';
+const MONGO_URI = process.env.MONGO_URI;
 
 mongoose.connect(MONGO_URI)
   .then(() => {
